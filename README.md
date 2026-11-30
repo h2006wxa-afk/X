@@ -19,56 +19,56 @@
       display: flex;
       align-items: center;
       justify-content: center;
-      padding: 20px 16px;
+      padding: 28px 16px;
     }
     .card {
       width: 100%;
-      max-width: 360px;
+      max-width: 520px;
       background-color: #141414;
       border: 1px solid #2a2a2a;
-      border-radius: 20px;
-      padding: 36px 22px 28px;
+      border-radius: 28px;
+      padding: 56px 36px 44px;
       text-align: center;
       position: relative;
-      box-shadow: 0 20px 40px rgba(0,0,0,0.5);
+      box-shadow: 0 28px 56px rgba(0,0,0,0.5);
     }
     .blue-line {
       position: absolute;
       top: 0;
       left: 0;
       right: 0;
-      height: 4px;
+      height: 5px;
       background-color: #3b82f6;
-      border-radius: 20px 20px 0 0;
+      border-radius: 28px 28px 0 0;
     }
     .name {
-      font-size: 26px;
+      font-size: 36px;
       font-weight: bold;
-      margin: 18px 0 6px;
+      margin: 28px 0 6px;
       color: #ffffff;
     }
     .title {
-      font-size: 14px;
+      font-size: 18px;
       color: #999999;
-      margin-bottom: 28px;
+      margin-bottom: 40px;
     }
     .links {
       display: flex;
       flex-direction: column;
-      gap: 12px;
+      gap: 18px;
     }
     .links a {
       display: flex;
       align-items: center;
       justify-content: center;
-      gap: 12px;
+      gap: 16px;
       background-color: #1a1a1a;
       border: 1px solid #2a2a2a;
       color: #ffffff;
       text-decoration: none;
-      padding: 15px 18px;
-      border-radius: 14px;
-      font-size: 15px;
+      padding: 20px 24px;
+      border-radius: 18px;
+      font-size: 18px;
       font-weight: 500;
       transition: border-color 0.2s;
     }
@@ -77,8 +77,8 @@
       background-color: #1f1f1f;
     }
     .icon {
-      width: 22px;
-      height: 22px;
+      width: 28px;
+      height: 28px;
       flex-shrink: 0;
     }
     .icon svg {
